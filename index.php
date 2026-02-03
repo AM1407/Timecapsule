@@ -1,7 +1,8 @@
 <?php
 // Define the opening date and convert to JS milliseconds
-$targetDate = strtotime("2030-01-01 12:00:00");
+$targetDate = strtotime("2036-02-03 12:00:00");
 $jsEndTime = $targetDate * 1000; 
+$targetTime = $targetDate;
 
 // Secret bypass check: use ?preview=laughitoff in URL
 $previewMode = isset($_GET['preview']) && $_GET['preview'] == 'laughitoff';
