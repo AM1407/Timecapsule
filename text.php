@@ -1,0 +1,1 @@
+<p>“You can’t climb the ladder of success if you’re busy licking every rung to see what it tastes like.”</p>
